@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ELEVEN 11 GLAMZ | Classy & Affordable Jewelry</title>
+  <meta name="description" content="Shop classy and affordable jewelry, watches and accessories for women, men and children in Ikorodu." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container nav">
+      <div class="brand">
+        <h1>ELEVEN 11 GLAMZ</h1>
+        <span>Classy • Affordable • Timeless</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a href="#cart" class="btn btn-dark">Cart (<span id="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">✨ Open 24/7 • Ikorodu, Lagos</div>
+        <h2>Luxury style that <br>doesn’t empty your pocket.</h2>
+        <p>
+          Discover classy and affordable jewelry, watches and accessories for women, men and children.
+          Shop your favorites and send your order directly to our CEO on WhatsApp — fast, simple and personal.
+        </p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn btn-gold">Shop Collection</a>
+          <a href="https://wa.me/2348147501640?text=Hello%20ELEVEN%2011%20GLAMZ%2C%20I%20want%20to%20make%20an%20enquiry." target="_blank" class="btn btn-dark">Chat on WhatsApp</a>
+        </div>
+
+        <div class="hero-points">
+          <div class="point"><strong>24/7</strong><span>Always open for orders</span></div>
+          <div class="point"><strong>₦3,500+</strong><span>Affordable glam options</span></div>
+          <div class="point"><strong>For Everyone</strong><span>Women, men & children</span></div>
+        </div>
+
+        <div class="notice">
+          <strong>How ordering works:</strong> Add items to cart → click “Send Order to WhatsApp” → your selected products are sent directly for confirmation.
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1200&q=80" alt="Luxury jewelry and watches display" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="shop">
+    <div class="container">
+      <h2 class="section-title">Featured Collection</h2>
+      <p class="section-sub">Curated watches, jewelry and accessories available right now at ELEVEN 11 GLAMZ.</p>
+
+      <div class="filters">
+        <input id="searchInput" class="input" type="text" placeholder="Search product, brand or style..." />
+        <select id="categoryFilter" class="select">
+          <option value="all">All Categories</option>
+          <option value="Watches">Watches</option>
+          <option value="Jewelry">Jewelry</option>
+          <option value="Accessories">Accessories</option>
+        </select>
+        <select id="sortFilter" class="select">
+          <option value="default">Sort By</option>
+          <option value="low-high">Price: Low to High</option>
+          <option value="high-low">Price: High to Low</option>
+        </select>
+      </div>
+
+      <div id="productsGrid" class="products-grid"></div>
+
+      <div class="more-products-note">
+        <p>
+          Looking for more styles, latest arrivals or available designs?
+          Visit our Instagram page:
+          <a href="https://instagram.com/eleven11___glamz" target="_blank">@eleven11___glamz</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cart">
+    <div class="container">
+      <h2 class="section-title">Your Cart</h2>
+      <p class="section-sub">No online payment here — just select what you want and send it directly on WhatsApp.</p>
+
+      <div class="cart-wrap">
+        <div class="panel">
+          <h3 style="margin-bottom: 1rem;">Selected Items</h3>
+          <div id="cartItems" class="cart-items"></div>
+          <p id="emptyCart" class="empty-state">Your cart is empty. Add some glam ✨</p>
+        </div>
+
+        <div class="panel">
+          <h3 style="margin-bottom: 1rem;">Order Summary</h3>
+          <div class="summary-row"><span>Items</span><strong id="summaryItems">0</strong></div>
+          <div class="summary-row"><span>Estimated Total</span><strong class="total" id="summaryTotal">₦0</strong></div>
+          <p class="small" style="margin: 1rem 0 1.4rem;">You can confirm delivery, availability and exact variants on WhatsApp.</p>
+          <button class="btn btn-gold" style="width: 100%;" onclick="sendToWhatsApp()">Send Order to WhatsApp</button>
+          <a href="https://instagram.com/eleven11___glamz" target="_blank" class="btn btn-dark" style="width: 100%; margin-top: .8rem;">Visit Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div>
+        <h2 class="section-title">About ELEVEN 11 GLAMZ</h2>
+        <p class="section-sub">
+          ELEVEN 11 GLAMZ is a jewelry and accessories brand in Lagos offering classy, stylish and affordable pieces for every age and vibe.
+          Whether you're shopping for a statement watch, elegant jewelry, or the perfect gift, we bring glam that feels premium without the premium stress.
+        </p>
+      </div>
+      <div class="feature-list">
+        <div class="feature-item"><strong>Affordable Luxury</strong>Beautiful pieces from as low as ₦3,500 and premium watches at friendly prices.</div>
+        <div class="feature-item"><strong>For Women, Men & Children</strong>Versatile collections for personal style, gifts and special moments.</div>
+        <div class="feature-item"><strong>Always Available</strong>Open 24/7 for enquiries and orders through WhatsApp and Instagram.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reviews">
+    <div class="container">
+      <h2 class="section-title">Customer Reviews</h2>
+      <p class="section-sub">Happy customers help new customers buy with confidence. Reviews are saved in the browser and shown instantly on the page.</p>
+
+      <div class="reviews-grid">
+        <div class="panel">
+          <h3 style="margin-bottom: 1rem;">Leave a Review</h3>
+          <form id="reviewForm" class="review-form">
+            <input class="input" type="text" id="reviewName" placeholder="Your name" required />
+            <select class="select" id="reviewRating" required>
+              <option value="">Select rating</option>
+              <option value="5">★★★★★ - Excellent</option>
+              <option value="4">★★★★☆ - Very Good</option>
+              <option value="3">★★★☆☆ - Good</option>
+              <option value="2">★★☆☆☆ - Fair</option>
+              <option value="1">★☆☆☆☆ - Poor</option>
+            </select>
+            <textarea id="reviewText" rows="5" placeholder="Tell other customers about your experience..." required></textarea>
+            <button class="btn btn-gold" type="submit">Post Review</button>
+          </form>
+        </div>
+
+        <div class="panel">
+          <h3 style="margin-bottom: 1rem;">What Customers Are Saying</h3>
+          <div id="reviewsList"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div class="panel">
+        <h2 class="section-title" style="font-size: 2rem;">Contact & Location</h2>
+        <p class="muted" style="margin-bottom: 1rem;">Visit, message or order anytime.</p>
+        <div class="feature-list">
+          <div class="feature-item"><strong>Location</strong>Ikorodu, Lagos, Nigeria</div>
+          <div class="feature-item"><strong>WhatsApp</strong><a href="https://wa.me/2348147501640" target="_blank">+234 814 750 1640</a></div>
+          <div class="feature-item"><strong>Instagram</strong><a href="https://instagram.com/eleven11___glamz" target="_blank">@eleven11___glamz</a></div>
+          <div class="feature-item"><strong>Store Hours</strong>Open 24/7</div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3 style="margin-bottom: 1rem;">Need help choosing?</h3>
+        <p class="muted" style="margin-bottom: 1.2rem;">Chat directly for recommendations, available colors, box options, gift packaging and latest arrivals.</p>
+        <a href="https://wa.me/2348147501640?text=Hello%20ELEVEN%2011%20GLAMZ%2C%20I%20need%20help%20choosing%20an%20item." target="_blank" class="btn btn-gold" style="width: 100%;">Talk to ELEVEN 11 GLAMZ</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> ELEVEN 11 GLAMZ. All rights reserved.</p>
+      <p>Built for classy, affordable glam.</p>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/2348147501640" target="_blank" aria-label="Chat on WhatsApp">💬</a>
+<!-- IMAGE PREVIEW MODAL -->
+<div id="imageModal" class="image-modal">
+  <span class="close-modal" onclick="closeImageModal()">×</span>
+  <img class="modal-content" id="modalImage">
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
